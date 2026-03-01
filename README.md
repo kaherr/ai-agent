@@ -1,0 +1,3 @@
+This project involves the development of a simple AI agentic tool using python. This project has been developed as a guided project using the [Boot.dev](https://www.boot.dev) curriculum.
+
+**Important: This project is only meant for learning purposes. Please do not use this project for your work or give it access to sensitive files or folders. It does not have the necessary security features in place.
